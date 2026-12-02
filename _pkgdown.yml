@@ -1,33 +1,31 @@
 destination: docs
-
 template:
   params:
     part_of: evoverse
-    footer: G. Caravagna, PhD.
-url:
-  caravagnalab.github.io/TINC
-  
+  bootstrap: 5
+url: https://caravagnalab.github.io/TINC/
 repo:
   url:
     home: https://github.com/caravagnalab/TINC/
     source: https://github.com/caravagnalab/TINC
     issue: https://github.com/caravagnalab/TINC/issues
     user: https://github.com/caravagnalab
-
-
 authors:
   Giulio Caravagna:
     href: https://www.caravagnalab.org
-
+  sidebar:
+    roles:
+    - aut
+    - cre
+    - ctb
 reference:
 - title: Available data
-  desc:  Example fit data, and data sampler.
+  desc: Example fit data, and data sampler.
   contents:
   - fit_example
   - random_TIN
-
 - title: Data processing
-  desc:  Functions to pre-process the data, mainly parsers.
+  desc: Functions to pre-process the data, mainly parsers.
   contents:
   - load_TINC_input
   - load_VCF_Canvas
@@ -35,25 +33,63 @@ reference:
   - load_VCF_Strelka
   - load_VCF_CNA_DRAGEN
   - load_VCF_smallVar_DRAGEN
-
-
 - title: Data analysis
-  desc:  Functions to analyse the data, and plot results.
+  desc: Functions to analyse the data, and plot results.
   contents:
   - autofit
   - to_string
   - plot_simple_report
   - plot_full_page_report
-  
 - title: S3 functions
-  desc:  Functions to print and plot a `tinc_obj`
+  desc: Functions to print and plot a `tinc_obj`
   contents:
   - plot.tin_obj
   - print.tin_obj
-
 - title: CHIP analysis
-  desc:  Functions to check for the presence of clonal hematopoiesis in normal/tumour bams
+  desc: Functions to check for the presence of clonal hematopoiesis in normal/tumour bams
   contents:
   - check_CHIP_variants
+footer:
+  structure:
+    left:
+    - lab_credit
+    right:
+    - built_with
+  components:
+    lab_credit: Developed by [Cancer Data Science Laboratory](https://www.caravagnalab.org/).
+home:
+  sidebar:
+    structure:
+    - lab_support
+    - links
+    - license
+    - citation
+    - authors
+    - lab_status
+    components:
+      lab_support:
+        title: Help & Support
+        text: '[![Help & Support](https://img.shields.io/badge/Help_%26_Support-Issues-155a76)](https://github.com/caravagnalab/TINC/issues)'
+      lab_status:
+        title: Development status
+        text: 'Lifecycle: not declared
 
 
+          [![pkgdown](https://github.com/caravagnalab/TINC/actions/workflows/pkgdown.yaml/badge.svg?branch=master)](https://github.com/caravagnalab/TINC/actions/workflows/pkgdown.yaml)
+
+
+          [![R CMD check](https://github.com/caravagnalab/TINC/actions/workflows/check-standard.yaml/badge.svg?branch=master)](https://github.com/caravagnalab/TINC/actions/workflows/check-standard.yaml)'
+navbar:
+  structure:
+    left:
+    - intro
+    - reference
+    - articles
+    - news
+  components:
+    intro:
+      text: Get Started
+      href: articles/TINC.html
+    news:
+      text: Changelog
+      href: news/index.html
