@@ -2,6 +2,8 @@
 output: github_document
 ---
 
+[![Package CI](https://github.com/caravagnalab/TINC/actions/workflows/package-ci.yaml/badge.svg)](https://github.com/caravagnalab/TINC/actions/workflows/package-ci.yaml)
+
 ```{r, include = FALSE}
 knitr::opts_chunk$set(
   collapse = TRUE,
@@ -14,8 +16,6 @@ knitr::opts_chunk$set(
 # TINC <a href="caravagnalab.github.io/TINC"><img src="man/figures/logo.png"  style="float:right; height:139px;" /></a>
 
 <!-- badges: start -->
-[![R-CMD-check](https://github.com/caravagnalab/TINC/workflows/R-CMD-check/badge.svg)](https://github.com/caravagnalab/TINC/actions)
-[![pkgdown](https://github.com/caravagnalab/TINC/actions/workflows/pkgdown.yaml/badge.svg)](https://github.com/caravagnalab/TINC/actions/workflows/pkgdown.yaml)
 <!-- badges: end -->
 
 `TINC` is a package to determine the contamination of tumour DNA in a matched normal sample. The approach uses evolutionary theory applied to read counts data from whole-genome sequencing assays. 

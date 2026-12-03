@@ -47,3 +47,6 @@ cfg.R
 #doc
 #Meta
 
+.ci-library/
+_ci-check/
+_site/

@@ -1,10 +1,9 @@
+[![Package CI](https://github.com/caravagnalab/TINC/actions/workflows/package-ci.yaml/badge.svg)](https://github.com/caravagnalab/TINC/actions/workflows/package-ci.yaml)
 
 # TINC <a href="caravagnalab.github.io/TINC"><img src="man/figures/logo.png" align="right" height="139" /></a>
 
 <!-- badges: start -->
 
-[![R-CMD-check](https://github.com/caravagnalab/TINC/workflows/R-CMD-check/badge.svg)](https://github.com/caravagnalab/TINC/actions)
-[![pkgdown](https://github.com/caravagnalab/TINC/actions/workflows/pkgdown.yaml/badge.svg)](https://github.com/caravagnalab/TINC/actions/workflows/pkgdown.yaml)
 <!-- badges: end -->
 
 `TINC` is a package to determine the contamination of tumour DNA in a

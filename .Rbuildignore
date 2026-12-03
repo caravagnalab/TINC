@@ -5,3 +5,6 @@
 ^\.github$
 ^_pkgdown\.yml$
 ^codecov\.yml$
+^\.ci-library$
+^_ci-check$
+^_site$

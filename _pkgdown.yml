@@ -49,8 +49,6 @@ reference:
   desc: Functions to check for the presence of clonal hematopoiesis in normal/tumour bams
   contents:
   - check_CHIP_variants
-  - chip_hotspots
-  - chip_mutations
 footer:
   structure:
     left:
