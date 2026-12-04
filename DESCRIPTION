@@ -48,5 +48,5 @@ Suggests:
     knitr,
     rmarkdown
 VignetteBuilder: knitr
-URL: https://github.com/caravagnalab/TINC
+URL: https://caravagnalab.github.io/TINC, https://github.com/caravagnalab/TINC
 BugReports: https://github.com/caravagnalab/TINC/issues

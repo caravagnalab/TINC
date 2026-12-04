@@ -22,6 +22,8 @@ reference:
 - title: Available data
   desc: Example fit data, and data sampler.
   contents:
+  - chip_hotspots
+  - chip_mutations
   - fit_example
   - random_TIN
 - title: Data processing
